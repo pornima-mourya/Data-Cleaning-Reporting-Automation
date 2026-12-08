@@ -1,0 +1,17 @@
+SALES ANALYSIS REPORT
+=====================
+Total Sales: 660000.0
+Total Orders: 12
+Total Quantity Sold: 23.0
+
+Sales by City:
+City
+Delhi     180000.0
+Mumbai    300000.0
+Pune      180000.0
+
+Sales by Product:
+Product
+Laptop    420000.0
+Mobile    120000.0
+Tablet    120000.0
